@@ -1,4 +1,6 @@
 <script lang="ts" setup>
+import { SpeedInsights } from '@vercel/speed-insights/vue'
+
 // SEO: Home page meta
 const siteName = 'Bakery'
 const pageTitle = '精選烘焙，手工美味｜Bakery'
@@ -52,5 +54,6 @@ useHead({
     </div>
 
     <FrontFooter />
+    <SpeedInsights />
   </div>
 </template>
